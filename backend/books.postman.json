@@ -1,0 +1,77 @@
+{
+    "info": {
+        "name": "BookShelf API",
+        "description": "Colección de pruebas para la API REST de BookShelf.",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "variable": [
+        {
+            "key": "baseUrl",
+            "value": "http://localhost:3000"
+        },
+        {
+            "key": "bookId",
+            "value": "REEMPLAZAR_POR_ID_REAL"
+        }
+    ],
+    "item": [
+        {
+            "name": "Comprobar API",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": "{{baseUrl}}/"
+            }
+        },
+        {
+            "name": "Obtener todos los libros",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": "{{baseUrl}}/api/books"
+            }
+        },
+        {
+            "name": "Registrar libro",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"title\": \"Cien años de soledad\",\n    \"author\": \"Gabriel García Márquez\",\n    \"genre\": \"Realismo mágico\",\n    \"year\": 1967,\n    \"status\": \"Pendiente\",\n    \"cover\": \"\"\n}"
+                },
+                "url": "{{baseUrl}}/api/books"
+            }
+        },
+        {
+            "name": "Editar libro",
+            "request": {
+                "method": "PUT",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"status\": \"Leído\"\n}"
+                },
+                "url": "{{baseUrl}}/api/books/{{bookId}}"
+            }
+        },
+        {
+            "name": "Eliminar libro",
+            "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": "{{baseUrl}}/api/books/{{bookId}}"
+            }
+        }
+    ]
+}

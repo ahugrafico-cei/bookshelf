@@ -1,0 +1,55 @@
+### BOOKSHELF - PRUEBAS DE LA API
+
+@baseUrl = http://localhost:3000/api/books
+
+### 1. Comprobar que la API responde
+GET http://localhost:3000/
+
+### 2. Obtener todos los libros
+GET {{baseUrl}}
+
+### 3. Registrar un libro
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+    "title": "Cien años de soledad",
+    "author": "Gabriel García Márquez",
+    "genre": "Realismo mágico",
+    "year": 1967,
+    "status": "Pendiente",
+    "cover": ""
+}
+
+### 4. Registrar otro libro
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+    "title": "Pedagogía del oprimido",
+    "author": "Paulo Freire",
+    "genre": "Filosofía y educación",
+    "year": 1968,
+    "status": "Leyendo",
+    "cover": ""
+}
+
+### 5. Buscar un libro por su ID
+### Sustituir ID_LIBRO por un ID real obtenido en MongoDB
+GET {{baseUrl}}/ID_LIBRO
+
+### 6. Actualizar un libro
+### Sustituir ID_LIBRO por un ID real
+PUT {{baseUrl}}/ID_LIBRO
+Content-Type: application/json
+
+{
+    "status": "Leído"
+}
+
+### 7. Eliminar un libro
+### Sustituir ID_LIBRO por un ID real
+DELETE {{baseUrl}}/ID_LIBRO
+
+### 8. Comprobar el resultado final
+GET {{baseUrl}}
