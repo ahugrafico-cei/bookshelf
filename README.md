@@ -28,6 +28,8 @@ La aplicación no ofrece servicios de venta ni lectura digital. Su objetivo es o
 - Postman
 - Google Stitch
 - ChatGPT
+- Render
+- Vercel
 
 ## 3. Funcionalidades
 
@@ -67,7 +69,7 @@ bookshelf/
 └── README.md
 ```
 
-## 5. Instalación
+## 5. Instalación y ejecución local
 
 ### Requisitos
 - Node.js y npm.
@@ -110,7 +112,7 @@ http://localhost:5173
 
 ## 6. API REST
 
-La API utiliza la siguiente dirección base:
+La API utiliza la siguiente dirección base en local:
 
 `http://localhost:3000/api/books`
 
@@ -125,12 +127,12 @@ La API utiliza la siguiente dirección base:
 
 Cada libro contiene:
 
-- title: título.
-- author: autor.
-- genre: género.
-- year: año de publicación.
-- status: estado de lectura.
-- cover: URL opcional de portada.
+- `title`: título.
+- `author`: autor.
+- `genre`: género.
+- `year`: año de publicación.
+- `status`: estado de lectura.
+- `cover`: URL opcional de portada.
 
 Los estados disponibles son:
 - Pendiente
@@ -141,23 +143,29 @@ Los estados disponibles son:
 
 Se utilizó ChatGPT como herramienta de apoyo durante el desarrollo.
 
-Sus principales aplicaciones fueron:
+La IA sirvió como asistente para planificar el proyecto, resolver dudas técnicas, revisar código, identificar posibles errores y preparar la documentación.
 
-- Planificación y organización del proyecto.
-- Orientación sobre la estructura del frontend y backend.
-- Apoyo en la implementación de operaciones CRUD.
-- Revisión y corrección de código.
-- Desarrollo de estilos CSS.
-- Preparación de pruebas de la API.
-- Elaboración de documentación.
+### Correcciones y validaciones manuales
 
-Las propuestas de código fueron revisadas, adaptadas e integradas durante el desarrollo. También se realizaron pruebas manuales para comprobar el funcionamiento de la aplicación.
+Las propuestas de la IA no se incorporaron automáticamente. Durante el desarrollo se revisaron y adaptaron las soluciones para ajustarlas a la estructura y necesidades de BookShelf.
+
+Se realizaron pruebas manuales para comprobar la conexión entre React, Express y MongoDB Atlas. También se verificaron las operaciones de creación, consulta, edición y eliminación de libros.
+
+Cuando aparecieron problemas de implementación o configuración, se revisó el código y se realizaron ajustes antes de continuar.
+
+### Decisiones y aprendizajes
+
+El uso de IA permitió avanzar en la resolución de dudas técnicas y comprender mejor la comunicación entre frontend, backend y base de datos.
+
+Se decidió mantener una arquitectura sencilla, separar las responsabilidades del frontend y backend y utilizar MongoDB Atlas para almacenar los libros de forma persistente.
+
+El desarrollo permitió reforzar conocimientos de React, Node.js, Express, Mongoose, operaciones CRUD, conexión con bases de datos y despliegue de aplicaciones web.
 
 ## 9. Pruebas realizadas
 
 Se comprobaron las siguientes funcionalidades:
 
-- Conexión entre React y Express.
+- Conexión entre React y la API.
 - Conexión con MongoDB Atlas.
 - Registro de libros.
 - Consulta de libros.
@@ -166,9 +174,22 @@ Se comprobaron las siguientes funcionalidades:
 - Búsqueda por título y autor.
 - Filtrado por estado de lectura.
 - Actualización de estadísticas.
+- Persistencia de los datos después de las operaciones realizadas.
 
-## 10. Estado del proyecto
+También se verificó el funcionamiento de la aplicación desplegada en producción.
 
-La aplicación funciona localmente y las operaciones principales del CRUD han sido verificadas.
+## 10. Despliegue
 
-El despliegue y la entrega final quedan pendientes.
+El proyecto está publicado en las siguientes plataformas:
+
+- **Frontend (Vercel):** https://bookshelf-red-one.vercel.app
+- **Backend (Render):** https://bookshelf-4jpe.onrender.com
+- **Repositorio GitHub:** https://github.com/ahugrafico-cei/bookshelf
+
+La base de datos está alojada en MongoDB Atlas y conectada al backend desplegado.
+
+## 11. Estado del proyecto
+
+BookShelf está desarrollado y desplegado. El frontend se comunica con la API y las operaciones principales del CRUD han sido verificadas en producción, comprobando que los cambios se guardan en MongoDB Atlas.
+
+El repositorio incluye los archivos de código, configuración, pruebas y documentación del proyecto.

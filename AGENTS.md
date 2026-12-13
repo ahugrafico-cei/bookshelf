@@ -20,6 +20,14 @@ Desarrollar BookShelf, una aplicación web Full Stack para gestionar una bibliot
 ### Base de datos
 - MongoDB Atlas
 
+### Herramientas
+- Visual Studio Code
+- Git y GitHub
+- Google Stitch
+- ChatGPT
+- Render
+- Vercel
+
 ## 3. Estructura del proyecto
 
 ```text
@@ -66,12 +74,12 @@ bookshelf/
 
 La colección `books` almacena documentos con los siguientes campos:
 
-- title: título del libro.
-- author: autor.
-- genre: género literario.
-- year: año de publicación.
-- status: estado de lectura.
-- cover: URL opcional de portada.
+- `title`: título del libro.
+- `author`: autor.
+- `genre`: género literario.
+- `year`: año de publicación.
+- `status`: estado de lectura.
+- `cover`: URL opcional de portada.
 
 Estados permitidos:
 - Pendiente
@@ -132,8 +140,16 @@ http://localhost:5173
 - El archivo `.env.example` debe contener únicamente valores de ejemplo.
 - No incluir contraseñas ni URI reales en la documentación.
 
-## 10. Estado del proyecto
+## 10. Despliegue
 
-El backend, frontend y conexión con MongoDB Atlas están implementados. Las operaciones CRUD, búsqueda y filtros han sido comprobados localmente.
+- Frontend: https://bookshelf-red-one.vercel.app
+- Backend: https://bookshelf-4jpe.onrender.com
+- Repositorio: https://github.com/ahugrafico-cei/bookshelf
 
-Quedan pendientes el repositorio remoto, el despliegue y la entrega final.
+La base de datos está alojada en MongoDB Atlas y conectada al backend desplegado.
+
+## 11. Estado del proyecto
+
+El backend, frontend y conexión con MongoDB Atlas están implementados. Las operaciones CRUD, búsqueda y filtros han sido comprobados localmente y en producción.
+
+El repositorio remoto está creado y el proyecto se encuentra desplegado en Render y Vercel. Queda pendiente la revisión final de los requisitos y la entrega en Classroom.

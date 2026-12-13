@@ -26,6 +26,14 @@ Desarrollar una aplicación Full Stack utilizando React, Node.js, Express y Mong
 ### Base de datos
 - MongoDB Atlas
 
+### Herramientas de desarrollo y despliegue
+- Visual Studio Code
+- Git y GitHub
+- Google Stitch
+- ChatGPT
+- Render
+- Vercel
+
 ## 4. Funcionalidades
 
 - Registrar libros.
@@ -50,7 +58,7 @@ Cada libro tendrá:
 
 ## 6. Diseño
 
-Se implementará el diseño preparado en Google Stitch.
+Se implementó el diseño preparado en Google Stitch.
 
 Identidad visual:
 - Color principal: #F47B20.
@@ -74,6 +82,8 @@ Identidad visual:
 
 ## 8. Estado actual
 
-El backend, el frontend y la conexión con MongoDB Atlas están implementados. Las operaciones CRUD, la búsqueda y los filtros se han probado localmente.
+El backend y el frontend están implementados y conectados con MongoDB Atlas. Las operaciones CRUD, la búsqueda y los filtros se han probado tanto localmente como en producción.
 
-Quedan pendientes el despliegue y la entrega final.
+El backend está desplegado en Render y el frontend en Vercel. La aplicación permite gestionar libros y comprobar la persistencia de los datos en MongoDB Atlas.
+
+El proyecto cuenta con un repositorio en GitHub y documentación técnica. Queda pendiente la revisión final de los requisitos y la entrega en Classroom.

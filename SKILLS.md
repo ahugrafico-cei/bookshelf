@@ -1,80 +1,93 @@
-# SKILLS.md – BookShelf
+# SKILLS – BookShelf
 
-## 1. Desarrollo frontend
-
-Tecnologías y conocimientos utilizados:
-
-- React: creación de interfaces y componentes.
-- Vite: configuración y ejecución del entorno de desarrollo.
-- JavaScript: lógica de la aplicación.
-- CSS: diseño visual y adaptación responsive.
-- useState: gestión de estados de la interfaz.
-- useEffect: carga inicial de los libros desde la API.
-- Fetch API: comunicación con el backend.
-
-## 2. Desarrollo backend
+## 1. Desarrollo Frontend
 
 Tecnologías y conocimientos utilizados:
 
-- Node.js: entorno de ejecución de JavaScript.
-- Express: creación del servidor y las rutas de la API REST.
-- Mongoose: conexión y comunicación con MongoDB.
-- CRUD: operaciones para crear, consultar, actualizar y eliminar libros.
-- Middleware: configuración de CORS y recepción de datos JSON.
-- Manejo de errores: respuestas HTTP y validaciones.
+- React.
+- Vite.
+- JavaScript.
+- HTML.
+- CSS.
+- Componentes reutilizables.
+- Gestión de estados con `useState`.
+- Gestión de efectos con `useEffect`.
+- Consumo de API REST mediante Fetch API.
+- Diseño responsive.
 
-## 3. Base de datos
+## 2. Desarrollo Backend
 
-- MongoDB Atlas: almacenamiento en la nube.
-- Colecciones: organización de los documentos.
-- Esquemas de Mongoose: definición de la estructura de los libros.
-- Validación de campos y estados permitidos.
-- Variables de entorno para proteger la conexión.
+Tecnologías y conocimientos utilizados:
+
+- Node.js.
+- Express.
+- JavaScript con módulos ES.
+- Creación de rutas REST.
+- Implementación de operaciones CRUD.
+- Gestión de peticiones y respuestas HTTP.
+- Middleware.
+- Manejo de errores.
+- Variables de entorno.
+
+## 3. Bases de datos
+
+- MongoDB Atlas.
+- Mongoose.
+- Diseño de esquemas y modelos.
+- Creación y consulta de documentos.
+- Actualización y eliminación de registros.
+- Conexión entre el backend y la base de datos.
 
 ## 4. Diseño de interfaces
 
-- Google Stitch: planificación visual de la aplicación.
-- Diseño responsive.
-- Jerarquía visual y organización de contenidos.
-- Paleta de colores y tipografía.
-- Formularios y tarjetas de información.
-- Experiencia de usuario (UX).
+- Google Stitch.
+- Definición de identidad visual.
+- Selección de colores y tipografías.
+- Diseño de formularios.
+- Diseño de catálogo.
+- Adaptación responsive.
 
 ## 5. Herramientas de desarrollo
 
-- Visual Studio Code: edición del código.
-- Git: control de versiones.
-- GitHub Desktop: gestión del repositorio.
-- Postman: pruebas de la API.
-- Archivos HTTP: ejecución de solicitudes de prueba.
-- ChatGPT: apoyo en programación, revisión y documentación.
+- Visual Studio Code.
+- Git.
+- GitHub.
+- GitHub Desktop.
+- Postman.
+- ChatGPT.
 
-## 6. Pruebas y validación
+## 6. Pruebas e integración
 
-- Pruebas de conexión entre React y Express.
-- Pruebas de operaciones CRUD.
+- Pruebas de endpoints HTTP.
+- Verificación de operaciones CRUD.
+- Integración entre React y Express.
 - Comprobación de persistencia en MongoDB Atlas.
-- Pruebas de búsqueda por título y autor.
-- Pruebas de filtrado por estado.
-- Validación de la interfaz en el navegador.
+- Pruebas funcionales en navegador.
+- Verificación del funcionamiento en producción.
 
-## 7. Documentación
+## 7. Despliegue
 
-- README.md: descripción e instrucciones de instalación.
-- PLAN.md: planificación del proyecto.
-- AGENTS.md: reglas y estructura de desarrollo.
-- TASKS.md: seguimiento de tareas.
-- SKILLS.md: tecnologías y habilidades utilizadas.
-- .env.example: ejemplo de configuración.
-- books.http: solicitudes de prueba.
-- books.postman.json: colección de Postman.
+- Render para publicar el backend.
+- Vercel para publicar el frontend.
+- Configuración de variables de entorno en producción.
+- Conexión entre la aplicación desplegada y la API.
 
-## 8. Aprendizajes del proyecto
+## 8. Documentación y organización
 
-- Desarrollo de una aplicación Full Stack.
-- Integración de React con una API REST.
-- Gestión de datos mediante MongoDB Atlas.
+- Elaboración de PLAN.md.
+- Elaboración de AGENTS.md.
+- Elaboración de SKILLS.md.
+- Seguimiento de tareas mediante TASKS.md.
+- Documentación técnica mediante README.md.
+- Uso de inteligencia artificial como apoyo al desarrollo.
+
+## 9. Aprendizajes adquiridos
+
+- Comprensión de la arquitectura Full Stack.
+- Comunicación entre frontend y backend.
+- Desarrollo de una API REST.
+- Gestión de datos con MongoDB Atlas.
 - Implementación de operaciones CRUD.
-- Gestión de estados en React.
-- Organización del código en frontend y backend.
-- Pruebas y validación de funcionalidades.
+- Integración de React con servicios externos.
+- Despliegue de una aplicación web completa.
+- Uso de Git y GitHub para el control de versiones.
