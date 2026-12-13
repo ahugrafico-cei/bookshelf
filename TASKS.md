@@ -27,14 +27,14 @@
 - [x] Comprobar persistencia en MongoDB.
 
 ## 5. Despliegue
-- [ ] Preparar repositorio GitHub.
-- [ ] Publicar mediante GitHub Desktop.
-- [ ] Desplegar backend.
-- [ ] Desplegar frontend.
+- [x] Preparar repositorio GitHub.
+- [x] Publicar mediante GitHub Desktop.
+- [x] Desplegar backend en Render.
+- [x] Desplegar frontend en Vercel.
 
 ## 6. Entrega
 - [x] Crear README.md.
-- [x] Documentar el uso de IA en README.md.
+- [ ] Documentar el uso de IA.
 - [x] Crear archivo .env.example.
 - [x] Crear archivo .http.
 - [x] Crear colección .postman.json.
