@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:3000/api/books";
+const API_URL = "https://bookshelf-4jpe.onrender.com/api/books";
 
 const initialForm = {
     title: "",
